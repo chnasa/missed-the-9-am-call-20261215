@@ -1,6 +1,6 @@
 """Missed the 9 AM Call entry.
 
-Writes one excuse line (109 characters, within the 1-120 gate) for
+Writes one excuse line (114 characters, within the 1-120 gate) for
 missing a 9 AM call to /output/entry.txt. Deterministic: no clock,
 no randomness, no input, no network.
 """
@@ -8,8 +8,8 @@ no randomness, no input, no network.
 import os
 
 ENTRY = (
-    "Sorry I missed the 9 AM call — I rehearsed joining it 3 times "
-    "in the shower, so my brain filed it under done."
+    "Sorry I missed the 9 AM call — I rehearsed my update 3 times "
+    "in the shower, so my brain filed the call under done."
 )
 
 
